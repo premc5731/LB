@@ -1,0 +1,58 @@
+date :- 22-06-2025
+
+Data structures :- it is the way of storing and representing the data
+
+------------------------------------------------------- |
+books :-                                                |
+kurumanchi                                              |
+Data structures and alogorithm made easy by "kurumanchi"|
+                                                        |
+core java by hotsman                                    |
+it has 2 volumes                                        |
+--------------------------------------------------------|
+
+linear data structures :- data is accessed linearly 
+non linear data structures :- data is accessed non linearly 
+
+-----------------------------------------------------------
+linked list -> singly , doubly linked list
+
+singly -> linear, circular
+doubly -> linear, circular
+
+so linked list are 4 types
+
+--------------------------------------
+imagine pointer as paper
+suppose i have written my house address on a paper1(*) and 
+that paper kept in side a drawer and
+that drawer address is written in another paper2(**)
+so paper2 have address -> paper1 -> house 
+
+-------------------------------------------
+
+in DS you should not define anything in global
+struct and typedef dony ocuppy any size so u can define them in global
+
+
+if it is object then access using (.) direct acesssing operator
+obj.data = 11;
+
+if it is pointer then access using (->) indirect acesssing operator
+ptr->data = 21;
+
+---------------------------------------------------
+
+problems on Linked list is divided in to 2 types
+
+                           linked list
+        for traversal                     for Update
+
+--------------------------------------------------------
+
+in insertfirst , insertlast, deletefirst, deletelast these 
+functions are always return SUCESS si in these functions u first create 
+a node and the start logic
+
+in 
+

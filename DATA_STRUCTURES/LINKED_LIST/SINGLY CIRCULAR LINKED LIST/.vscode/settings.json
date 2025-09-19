@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.ejs": "html",
+        "PROGRAM_343.C": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}

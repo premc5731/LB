@@ -1,0 +1,22 @@
+in java
+String :- immutable, string pool
+StringBuilder :- mutable, non synchronised, use for single thread
+StringBuffer :- mutable , synchronised , use for multi threading
+in java in there is no \0 at the end of string
+in java .length() it is a method in "string" class TC O(N)
+in java .length is a property i.e variable in "array" object TC O(1)
+
+in java each char is of 2 bytes
+str.toCharArray()
+str.CharAt(0)
+
+never write throws in fron of main it is wery wrong
+
+
+javac MarvellousString.java -d .
+to create a class of a package 
+program_213
+
+in charactersistics only make those variable which are required by all mathods dont make varaibles of method specific 
+ex characteristics shoul be string str
+not iCount or iCnt because there are method specific

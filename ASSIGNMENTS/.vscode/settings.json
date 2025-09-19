@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.ejs": "html",
+        "PROBLEM_1.C": "cpp",
+        "stdio.h": "c"
+    }
+}

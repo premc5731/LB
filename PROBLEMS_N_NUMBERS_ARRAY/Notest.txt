@@ -1,0 +1,29 @@
+int (*brr)[5] :- brr is an pointer to an array of 5 integers 
+brr++ will move forward 20 bytes
+
+
+int * ptr :- ptr is a pointer to an int 
+ptr++ will move 4 bytes forward
+
+int Arr[5] = {10,20,30,40,50};
+
+Display(&Arr,Arr);
+1st param is base address of array
+2nd param is base address of 1st element of an array which is an integers
+
+let us consider ptr = 100;
+ptr[0] == *(ptr + 0) => *(100)
+ptr[1] == *(ptr + 1) => *(104)
+ptr[2] == *(ptr + 2) => *(108)
+
+-------------------------------------
+ptr[0] = *ptr => *(100 + 0);
+
+------------------------------------
+
+"int ptr[] == int *ptr" here both are same can be used as param 
+of a function
+
+never do ptr++ in case of malloc because for freeing the address u have to provide
+base address in free() 
+now if u give free(ptr) then segmentation fault since ptr is not base address now

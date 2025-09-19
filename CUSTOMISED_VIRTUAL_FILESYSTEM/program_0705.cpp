@@ -1,0 +1,134 @@
+/////////////////////////////////////////////////////////////////
+//
+//  Header Files
+// 
+/////////////////////////////////////////////////////////////////
+// #include<unistd.h>
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+
+#include<iostream>
+using namespace std;
+
+/////////////////////////////////////////////////////////////////
+//
+//  User Defined Macros
+// 
+/////////////////////////////////////////////////////////////////
+
+#define MAXFILESIZE 100
+#define MAXINODE 5
+
+#define READ 1
+#define WRITE 2
+#define EXECUTE 4
+
+#define REGULARFILE 1
+#define SPECIALFILE 2
+
+#define START 0
+#define CURRENT 1
+#define END 2
+
+/////////////////////////////////////////////////////////////////
+//
+//  Structure Name: BootBlock
+//  Description : Holds information to boot the operating system
+// 
+/////////////////////////////////////////////////////////////////
+
+struct BootBlock
+{
+    char Information[100];
+}bootobj;
+
+/////////////////////////////////////////////////////////////////
+//
+//  Structure Name: SuperBlock
+//  Description : Holds information about the file system
+// 
+/////////////////////////////////////////////////////////////////
+
+struct SuperBlock
+{
+    int TotalInodes;
+    int FreeInodes;
+};
+
+/////////////////////////////////////////////////////////////////
+//
+//  Structure Name: Inode
+//  Description : Holds information about the file
+// 
+/////////////////////////////////////////////////////////////////
+
+typedef struct Inode
+{
+    char FileName[50];
+    int InodeNumber;
+    int FileSize;
+    int ActualFileSize;
+    int FileType;
+    int ReferenceCount;
+    int Permission;
+    int LinkCount;
+    char *Buffer;
+    struct Inode *next;
+}INODE, *PINODE, **PPINODE;
+
+/////////////////////////////////////////////////////////////////
+//
+//  Structure Name: FileTable
+//  Description : Holds information about the opened file
+// 
+/////////////////////////////////////////////////////////////////
+
+typedef struct FileTable
+{
+    int ReadOffset;
+    int WriteOffset;
+    int count;
+    int mode;
+    PINODE ptrInode;
+
+}FILETABLE, *PFILETABLE;
+
+/////////////////////////////////////////////////////////////////
+//
+//  Structure Name: UAREA
+//  Description : Holds information about the process
+// 
+/////////////////////////////////////////////////////////////////
+
+struct UAREA
+{
+    char ProcessName[50];
+    PFILETABLE UFDT[MAXINODE];
+};
+
+/////////////////////////////////////////////////////////////////
+//
+//  Global Variables or objects used in the project
+// 
+/////////////////////////////////////////////////////////////////
+
+SuperBlock superobj;
+PINODE head = NULL;
+UAREA uareaobj;
+
+
+/////////////////////////////////////////////////////////////////
+//
+//  Entry point function of poject (main)
+// 
+/////////////////////////////////////////////////////////////////
+
+int main()
+{
+    strcpy(bootobj.Information , "Boot process of Operating System Done");
+
+    cout<<bootobj.Information<<"\n";
+   
+    return 0;
+}

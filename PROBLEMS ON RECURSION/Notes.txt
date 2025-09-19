@@ -1,0 +1,2 @@
+core dump :- is nothing but postmortem report of our process if any segmentation fault occurs 
+core dump :- clicking the image of addressspace and dumping at one place

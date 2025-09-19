@@ -1,0 +1,72 @@
+manual page on linux
+
+man == manual it is like book of all things which has descriptions of all system calls 
+
+
+
+"owner" :- is user name ie users\premc 
+so premc is the owner
+
+fd is 3 for the first file in program
+
+// O_RDONLY
+// O_WRONLY
+// O_RDWR
+// O_APPEND
+
+
+
+STDIN   :- Keyboard
+STDOUT  :- output on monitor
+STDERR  :- error on monitor
+
+STDIN  [0]
+STDOUT [1]
+STDERR [2]
+
+write(1,"Jay Ganesh...",13); here fd is 1 so it will display on console
+so internally printf calls write function call
+
+
+that's why fd(file descriptor) we get as "3" [3]
+
+fopen()             Application programer   library function
+   |
+open()              system programmer       systemcall
+   |
+open  Algorithm
+   |
+kernel
+   |
+hardware
+
+(kisme , kya , kitna ) params of write(fd,Buffer,size)
+
+when u open the file in read , write or rdwr then default offset is set at 0
+offset is like bookmark of a book
+
+when u want to write any thing then open file in append mode
+
+---------------------------------------------------
+consider a scenario
+
+A 50 lit bucket
+and a 1 lit or mug
+
+so here bucket is file
+and mug is a Buffer
+
+jabtak pani khatam na ho mug se pani nikalte jao
+use while loop
+
+
+Os have 1 thread to clean garbage values
+it is like a hotel with 1 cleaner and there hotel is full of rush
+so u have to raise the hand say to cleaner same happens in Operating system
+
+
+books 
+modern os by achud golkar
+os by tanin berb
+
+logical errors are "bug"

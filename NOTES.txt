@@ -1,0 +1,75 @@
+
+----------------------------------------------------------------------------------------------------
+date : 28-04-2025 session-02
+gcc pro tab => will give the program_1.c
+
+printf() here f == formatted and %d , %f is a format specifier
+
+in industry always your bussiness logic should be inside the separate function
+always write datatype of varible in varible name ex iTotalMarks here i == int
+according to industry standards there should be no user interaction in bussiness function i.e
+there should be no printf and scanf
+----------------------------------------------------------------------------------------------------
+Commands to create a file:
+
+Command			creates File?	Adds Content?			Interactive?	Use Case
+
+echo. > filename.txt	Yes		Adds a blank line		No		When you want a non-empty text file
+type nul > filename.txt	Yes		Empty file (0 bytes)		No		When you want a completely empty file
+copy con filename.txt	Yes		You type content manually	Yes		When you want to enter content on the spot
+----------------------------------------------------------------------------------------
+
+date : 04-05-2025 session-03
+
+filter and updater
+filter = is always taken at the starting of taking input and filter says return -1
+updater = it will not say to return it will automatically update the input as required
+
+mail is the official way of communication
+cc , bcc
+
+
+
+
+---------------------------------------------------------------------------------------
+date : 05-05-2025 session-04
+
+gcc 3_program_7.c -o myexe -w   
+here -w means wall that is supress all warnings
+
+you should never return hardcoded value 
+ex return 900; return 700;
+
+always filter should be inside helper function because if any body ask u function u will give helper not the main so ur helper function is the function which u will be giving to any body and ur helper function should handle all cases
+ 
+*** in for loop first find what is start , end, gap
+and in company for non changing values do underline
+ex
+6 -> start
+5
+4 -> gap => 1(--)(non changing value)
+3
+2
+1 -> stop(non changing value)
+
+----------------------------------------------------------------------------------------
+date : 11-05-2025 session-05
+
+if in question is there check wether and o/p is in true or false so use bool 
+if o/p is more than 2 then dont use bool
+
+3 -> 3.00 upgrade
+3.00 -> 3 downgrade
+
+there should be always one return value in some company
+
+----------------------------------------------------------------------------------------
+date : 12-05-2025 session-06
+
+best case = bus stop jate hi turant bas mil gai
+average case = bus stop jate hi 2, 3  bas mili 
+worst case = bus stop jate hi day ki last bus mili after many hours 
+
+space complexity = is calculated only when u use dynamic memory i.e malloc , calloc, realloc, new 
+
+ **** never write return statement inside a loop it is bad programming practise

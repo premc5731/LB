@@ -1,0 +1,27 @@
+imagine singly lunked list as 
+realife example
+
+consider a pt teacher who is considered as head
+and student as nodes 
+so head remembers the first student name only 
+
+-----------------------------------------------------------------
+type :- 1
+while(temp != NULL) it will travel all the node, stop at "NULL"
+{
+    temp = temp->next;
+}
+
+type :- 2
+while(temp->next != NULL) it will stop at "last node"
+{
+    temp = temp->next;
+}
+
+type :- 3
+while(temp->next->next != NULL) it will stop at "second last node" 
+{
+    temp = temp->next;
+}
+
+----------------------------------------------------------------

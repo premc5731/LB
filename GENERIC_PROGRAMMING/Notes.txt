@@ -1,0 +1,46 @@
+always we create bussiness logic function generic not main()
+
+template <class T> 
+here u can replace T with any name
+
+after compliation every generic program is converted int specific
+so at runtime all programs are specific
+
+generic programming is only at compile time
+not at runtime
+
+
+all generic are converted to specific at compile time
+so conversion of generic to specific at compile time is 
+called as template instantiation
+
+problems which can be converted to generic are
+1. problems on numbers in which we are not breaking the number 
+2. problems on n numbers(arrays) 
+3. problems on pattern printing 
+
+canot be converted are
+problems on bitwise
+problems on digits
+
+in generic programing internally the concept of name mangling takes place
+
+a = 10, b = 11;
+in call by value u are passing (a,b)=> internally(10,11)
+in call by value u are reference (a,b)=> internally(a,b)
+in value u are passing copy of the data
+internally compiler calls copy constructor in cpp class{} program
+
+in reference u are passing names of the variable 
+
+call by value is fast than call by address
+
+*** java dont support call by reference ***
+
+
+if class is generic then all functions of that class is generic 
+
+Demo obj;
+here obj is of auto storage class 
+so life time of auto storage class is life time of stack of caller
+at the end of caller i.e just befor return the destructor is called

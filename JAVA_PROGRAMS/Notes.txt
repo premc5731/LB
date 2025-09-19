@@ -1,0 +1,5 @@
+"core java by horstmann" best book for java
+in java unintialised varibales are not allowed
+
+size of empty class object is 1 byte ;
+*** i.e if your class dont have characteristics and it have only behaviours then size of object will be 1 byte ***

@@ -1,0 +1,36 @@
+to read from file we use fileInputstream()
+to write from file we use fileOutputstream()
+
+************************************************
+filereader
+file write 
+theses classes uses character io
+*** it can read, write only .txt file
+
+fileInputstream
+fileOutputstream  
+this classes uses byte io
+*** so in this it can read , write audio,video, pdf etc
+
+*****************************************************
+File Arr[] = fobj.listFiles();
+
+in os everything is file so folder is also a file
+listfiles() method will return the array of file class objects of all the files which present in the folder
+-----------------------------------------------------------------------------------
+what is the use of this project:-
+
+1. it reduces the network trafic
+if we send multiple files then it leads network traffic so when we pack so we are sending only one file 
+so network traffic is less
+
+2.when we send a file through mail so mail has a limitation of number of files so 
+to overcome that we can pack those files into one file and send it 
+------------------------------------------------------------------------------------------------
+
+here creating a file object mean we the object contains information regarding the file 
+not the file content
+
+
+
+
